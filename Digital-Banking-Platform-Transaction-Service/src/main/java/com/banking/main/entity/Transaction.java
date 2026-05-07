@@ -26,8 +26,8 @@ public class Transaction {
 
     private BigDecimal amount;
 
-    private String type;   // TRANSFER / DEPOSIT / WITHDRAW
-    private String status; // SUCCESS / FAILED
+    private String type;   //--> TRANSFER / DEPOSIT / WITHDRAW
+    private String status; //--> SUCCESS / FAILED
 
     private LocalDateTime createdAt;
 

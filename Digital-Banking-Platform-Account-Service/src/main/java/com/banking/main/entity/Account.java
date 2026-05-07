@@ -47,5 +47,5 @@ public class Account {
 	}
 
 	@Version
-	private Long version; // for optimistic locking
+	private Long version; //-->> for optimistic locking
 }

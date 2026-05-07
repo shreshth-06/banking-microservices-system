@@ -28,23 +28,23 @@ public class TransactionController {
     // TRANSFER
     @PostMapping("/transfer")
     public ResponseEntity<String> transfer(@RequestBody TransferRequest request) {
-        transactionService.transfer(request);
-        return ResponseEntity.ok("Transfer successful");
+        String response = transactionService.transfer(request);
+        return ResponseEntity.ok(response);
     }
 
     // DEPOSIT
     @PostMapping("/deposit")
     public ResponseEntity<String> deposit(@RequestParam Long accountId,
                                           @RequestParam BigDecimal amount) {
-        transactionService.deposit(accountId, amount);
-        return ResponseEntity.ok("Deposit successful");
+    	String response = transactionService.deposit(accountId, amount);
+    	 return ResponseEntity.ok(response);
     }
 
     // WITHDRAW
     @PostMapping("/withdraw")
     public ResponseEntity<String> withdraw(@RequestParam Long accountId,
                                            @RequestParam BigDecimal amount) {
-        transactionService.withdraw(accountId, amount);
-        return ResponseEntity.ok("Withdraw successful");
+    	String response = transactionService.withdraw(accountId, amount);
+    	 return ResponseEntity.ok(response);
     }
 }

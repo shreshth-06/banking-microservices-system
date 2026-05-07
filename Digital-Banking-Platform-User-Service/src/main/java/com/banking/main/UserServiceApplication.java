@@ -6,10 +6,10 @@ import org.springframework.cloud.client.discovery.EnableDiscoveryClient;
 
 @SpringBootApplication
 @EnableDiscoveryClient
-public class DigitalBankingPlatformApplication {
+public class UserServiceApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(DigitalBankingPlatformApplication.class, args);
+		SpringApplication.run(UserServiceApplication.class, args);
 	}
 
 }
