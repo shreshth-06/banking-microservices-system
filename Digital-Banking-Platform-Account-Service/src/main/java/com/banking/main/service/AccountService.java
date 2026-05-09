@@ -28,7 +28,7 @@ public class AccountService {
 
         Account account = new Account();
         account.setUserId(request.getUserId());
-        account.setBalance(BigDecimal.ZERO);
+        account.setBalance(request.getBalance());
 
         return accountRepository.save(account);
     }
